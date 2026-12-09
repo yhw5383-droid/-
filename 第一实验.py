@@ -44,8 +44,8 @@ LR = 3e-4
 WEIGHT_DECAY = 0.01
 WARMUP_STEPS = 500
 
-MIN_EPOCHS_PER_STAGE = 200000      # 每阶段至少跑这么多轮再判定
-MAX_EPOCHS_PER_STAGE = 2000000    # 单阶段上限，未过则记录并进入下一阶段
+MIN_EPOCHS_PER_STAGE = 2000      # 每阶段至少跑这么多轮再判定
+MAX_EPOCHS_PER_STAGE = 12000    # 单阶段上限，未过则记录并进入下一阶段
 EVAL_EVERY = 100
                  # 每多少轮做一次阶段判定
 TARGET_STAGE_ACC = 0.99         # 阶段域内命中门槛
